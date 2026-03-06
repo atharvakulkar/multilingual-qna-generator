@@ -1,0 +1,9 @@
+pdfplumber
+python-docx
+transformers
+torch
+pandas
+openpyxl
+nltk
+sentencepiece
+protobuf

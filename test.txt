@@ -1,0 +1,4 @@
+Artificial Intelligence (AI) is a branch of computer science.
+It enables machines to simulate human intelligence.
+AI is used in healthcare, finance, and transportation.
+Machine learning is a subset of AI.
